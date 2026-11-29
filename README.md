@@ -18,7 +18,3 @@ pip install -r requirements.txt
 jupyter notebook notebooks/
 ```
 Notebook membaca data lewat `../data/`, jadi jalankan dari folder `notebooks/`.
-
-## Catatan
-
-Draf dan percobaan lain disimpan di `_arsip/` dan tidak ikut ke repo.
