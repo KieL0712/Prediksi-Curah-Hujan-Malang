@@ -14,6 +14,21 @@ Hanya tersedia 19–25 pasangan latih. Notebook awal memakai pembagian acak dan 
 
 Jalankan `python insights/report.py` dari akar repositori untuk menghitung ulang tabel hasil. Gunakan numpy, pandas, openpyxl dan scikit-learn.
 
+<!-- detail -->
+### Apakah satu hari hujan menentukan hasil?
+
+Tanpa hujan 53 mm pada 26 Desember, MAE median sebesar 5,28 mm dan Random Forest 10,05 mm. Selisih paling kecil terjadi ketika 25 Desember dikeluarkan.
+
+![Selisih MAE per hari yang dilepas](insights/detail.svg)
+
+Saya mengeluarkan satu tanggal secara bergantian dari penilaian tanpa melatih ulang model. Setiap titik membandingkan enam hari. Selisih positif berarti galat median lebih kecil. Tujuh kelompok yang tumpang tindih ini belum mewakili bulan lain.
+
+[Data grafik](insights/detail.csv) · [Skrip Python](insights/detail.py) · [Buka visualisasi](https://kiel0712.github.io/hujan.html?lang=id#detail-study)
+
+Jalankan `python insights/detail.py` dari akar repositori untuk menghasilkan kembali tabel ini dari data yang disertakan.
+
+<!-- /detail -->
+
 ## Arsip eksperimen lomba dengan pembagian acak
 
 Skor berikut memakai fitur hari yang sama serta standardisasi pada seluruh deret. Gunakan uji berurutan di atas untuk membahas kemampuan meramal.
