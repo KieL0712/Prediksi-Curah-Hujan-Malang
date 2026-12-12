@@ -1,8 +1,26 @@
 # Prediksi Curah Hujan Desember 2024, Kabupaten Malang
 
+## Bisakah cuaca kemarin memprediksi hujan?
+
+Pada tujuh hari terakhir Desember 2024, galat absolut rata-rata median historis sebesar 10,89 mm. Random Forest menghasilkan 15,02 mm. Keduanya meleset pada hujan terlebat.
+
+![25–31 Des 2024 · mm](insights/figure.svg)
+
+[Studi interaktif](https://kiel0712.github.io/hujan.html?lang=id) · [Tabel hasil](insights/results.csv) · [Kode Python](insights/report.py)
+
+Pada setiap tanggal uji, saya melatih ulang 300 pohon dengan data terdahulu, memakai suhu maksimum dan kecepatan angin sehari sebelumnya. Empat pengukuran hujan yang tidak tersedia tetap kosong. Pergeseran waktu dilakukan sebelum penyaringan.
+
+Hanya tersedia 19–25 pasangan latih. Notebook awal memakai pembagian acak dan fitur hari yang sama. Skor terstandardisasinya tidak dapat dibandingkan langsung dengan ramalan satu hari ini.
+
+Jalankan `python insights/report.py` dari akar repositori untuk menghitung ulang tabel hasil. Gunakan numpy, pandas, openpyxl dan scikit-learn.
+
+## Arsip eksperimen lomba dengan pembagian acak
+
+Skor berikut memakai fitur hari yang sama serta standardisasi pada seluruh deret. Gunakan uji berurutan di atas untuk membahas kemampuan meramal.
+
 Prediksi curah hujan harian dengan pembelajaran mesin (Random Forest) dari data iklim harian Desember 2024, untuk lomba data mining Gelatik.
 
-## Hasil
+### Hasil eksperimen awal
 
 | Model | Fitur | R² data uji | MAE (skala terstandardisasi) |
 |---|---|---|---|
